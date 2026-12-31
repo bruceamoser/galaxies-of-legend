@@ -4,17 +4,17 @@ US dollars, December 31, 2026. Use the same list price for a given format on eac
 
 ## Digital books
 
-Use **$19 per standalone core PDF** for new drafts. Include the reader PDF and the related printable records. An extra copy of a sheet does not change the price. Quote supplements, bundles and print add-ons separately.
+Set every standalone book PDF to **$19** on DriveThruRPG and itch.io. This applies to existing and future books. Include the reader PDF and the related printable records. An extra copy of a sheet does not change the price. Price bundles and print add-ons separately.
 
 | Core book | Reader pages | PDF list | Per page |
 |---|---:|---:|---:|
 | Galaxies of Legend Player’s Book | 233 | $19 | 8.2¢ |
 | Galaxies of Legend Sector Architect’s Book | 130 | $19 | 14.6¢ |
-| Deeds of Legend Player’s Book | 243 | $18 | 7.4¢ |
-| Deeds of Legend Dungeon Architect’s Guide & Bestiary | 303 | $20 | 6.6¢ |
-| Project Neon Relic Core Operations Manual | 157 | $18 | 11.5¢ |
+| Deeds of Legend Player’s Book | 243 | $19 | 7.8¢ |
+| Deeds of Legend Dungeon Architect’s Guide & Bestiary | 303 | $19 | 6.3¢ |
+| Project Neon Relic Core Operations Manual | 157 | $19 | 12.1¢ |
 
-Both two-book sets total $38 when bought separately. Deeds and Neon Relic retain their previously approved prices. Use the per-page figures for comparison only. A new $19 core book keeps that price when pagination changes.
+The two Deeds PDFs cost $38 together, as do the two Galaxies PDFs. Page counts help compare editions. A change in pagination leaves the $19 price in place.
 
 ## Premium color paperbacks
 
